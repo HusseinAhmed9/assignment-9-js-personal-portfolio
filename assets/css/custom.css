@@ -1,0 +1,4 @@
+html { scroll-behavior: smooth; }
+.nav-links a.active { color: var(--color-primary); font-weight: 700; }
+.color-option { width: 3rem; height: 3rem; border-radius: 50%; cursor: pointer; }
+.color-option.selected { outline: 3px solid var(--color-primary); outline-offset: 3px; }
